@@ -3,6 +3,7 @@
 if your brave enough to attempt alone (if not you can always ask for help ).
 
 Required Tools:
+ - java 17
  - An IDE, preferably [eclipse](https://www.eclipse.org) but there are others.
  - Git [Download Here](https://git-scm.com/downloads)
 
