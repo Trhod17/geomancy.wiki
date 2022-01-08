@@ -51,3 +51,15 @@ Used to determine what can be used as a seeding crystal in the dipper
 
 Used to determine what fluid buckets can be used to fill the dipper
 
+# Dream Catcher
+***
+
+## Common
+`data/geomancy/tags/items/dream_common`
+
+Contains all the common gems obtainable from the dream catcher
+
+## Rare
+`data/geomancy/tags/items/dream_rare`
+
+Contains all the rare gems obtainable from the dream catcher
