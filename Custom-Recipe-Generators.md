@@ -18,7 +18,7 @@ Steps:
  - Step 8: go to common then recipes and open GeomancyRecipeProvider.java
  - Step 9: scroll down till you see a method called InfusionRecipes and DippingRecipes
  - Step 10: add more recipes to those methods
- - Step 11: when done run gradlew rundata and then gradlew build in your preferred command line
+ - Step 11: when done run gradlew rundata and then refresh the eclipse project and launch the game from eclipse in your preferred command line
 
 ## adding to the github repo
 
