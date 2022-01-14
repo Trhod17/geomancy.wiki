@@ -20,4 +20,6 @@ Steps:
  - Step 10: add more recipes to those methods
  - Step 11: when done run gradlew rundata and then gradlew build in your preferred command line
 
- - Step 12: in github desktop make sure all changes are selected and then add a commit name and message, then click on commit, then repository > push.
+## adding to the github repo
+
+ - Step 1: in github desktop make sure all changes are selected and then add a commit name and message, then click on commit, then repository > push.
