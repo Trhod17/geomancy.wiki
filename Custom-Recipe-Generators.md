@@ -20,4 +20,4 @@ Steps:
  - Step 10: add more recipes to those methods
  - Step 11: when done run gradlew rundata and then gradlew build in your preferred command line
  - step 12: open file explorer and go to the project folder then build > libs and copy the files in there and paste into the mods file in .minecraft or whatever launcher you use to test the recipes
- - Step 13: when you want to commit the new recipes to the main repo (aka here) open the command line in the project folder and run git add . && git commit -m "commit message here". it will then ask you for a username and password (and youll need to be a collaborator unless you want to be dealing with pull requests.
+ - Step 13: in github desktop make sure all changes are selected and then add a commit name and message, then click on commit, then repository > push.
